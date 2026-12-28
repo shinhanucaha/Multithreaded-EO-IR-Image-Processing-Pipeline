@@ -1,0 +1,7 @@
+build/
+build-*/
+data/
+results/
+*.avi
+*.mp4
+LEARNING_GUIDE.md
